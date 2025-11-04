@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر المنتجات الإلكتروني</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>متجر المنتجات الإلكتروني</h1>
+            <div class="subtitle" id="typed-subtitle"></div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">جميع المنتجات</button>
+                <button class="filter-btn" data-filter="men's clothing">ملابس رجالية</button>
+                <button class="filter-btn" data-filter="electronics">إلكترونيات</button>
+                <button class="filter-btn" data-filter="jewelery">مجوهرات</button>
+                <button class="filter-btn" data-filter="women's clothing">ملابس نسائية</button>
+            </div>
+        </header>
+        
+        <div id="products-container" class="products-grid">
+           
+        </div>
+    </div>
+    
+   
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i>
+        <div class="cart-count" id="cartCount">0</div>
+    </div>
+    
+    
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2 class="cart-title">سلة التسوق</h2>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-content" id="cartContent">
+            <div class="cart-items" id="cartItems">
+
+            </div>
+            <div class="cart-total" id="cartTotal">المجموع: $0</div>
+            <div class="cart-actions">
+                <button class="checkout-btn" id="checkoutBtn">إتمام الشراء</button>
+                <button class="exit-cart-btn" id="exitCartBtn">خروج</button>
+            </div>
+        </div>
+        
+        <div class="order-success" id="orderSuccess">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 class="success-title">تمت العملية بنجاح!</h2>
+            <p class="success-message">شكراً لشرائك من متجرنا. تم إتمام عملية الشراء بنجاح وسيتم شحن طلبك خلال 3-5 أيام عمل.</p>
+            <button class="continue-shopping" id="continueShopping">مواصلة التسوق</button>
+        </div>
+    </div>
+    
+    <!-- Modal للتفاصيل -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle">اسم المنتج</h2>
+                <button class="close-modal" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="صورة المنتج">
+                </div>
+                <div class="modal-details">
+                    <div class="product-category" id="modalCategory">الفئة</div>
+                    <div class="modal-price" id="modalPrice">$0</div>
+                    <div class="modal-rating" id="modalRating">
+                        <!-- سيتم إضافة النجوم هنا -->
+                    </div>
+                    <p class="modal-description" id="modalDescription">وصف المنتج</p>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" id="modalAddToCart">
+                            <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+                        </button>
+                        <button class="btn btn-secondary" id="modalClose">
+                            <i class="fas fa-times"></i> إغلاق
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="cart-notification" id="cartNotification">
+        <i class="fas fa-check-circle"></i>
+        <span>تمت إضافة المنتج إلى سلة التسوق</span>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
